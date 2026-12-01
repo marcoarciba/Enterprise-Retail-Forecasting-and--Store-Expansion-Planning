@@ -44,6 +44,24 @@ The platform enabled:
 
 ---
 
+## Executive Highlights
+
+✅ End-to-end forecasting platform integrating ERP data, machine learning, and executive dashboards.
+
+✅ Store-level and category-level forecasting.
+
+✅ Inventory planning support.
+
+✅ New store expansion planning through Mirror Store methodology.
+
+✅ Commercial budgeting support.
+
+✅ Automated data extraction and consolidation from SAP HANA.
+
+✅ Forecast-driven decision support for commercial leadership.
+
+---
+
 ## Solution Architecture
 
 ![Solution Architecture](assets/solution_architecture.png)
@@ -137,20 +155,80 @@ Due to confidentiality constraints, historical evaluation reports and proprietar
 - Executive Power BI dashboards
 - Commercial and financial planning support
 
+## Operational Workflow
+
+The platform was designed to support the planning cycle used by commercial and operations teams:
+
+1. Extract transactional data from SAP HANA.
+2. Consolidate information across stores and product groups.
+3. Generate sales forecasts.
+4. Evaluate demand scenarios.
+5. Support inventory planning decisions.
+6. Support budgeting exercises.
+7. Estimate performance of new store locations.
+8. Deliver insights through executive dashboards.
+
+The objective was to provide a standardized planning methodology that reduced dependency on manual forecasting and spreadsheet-based analysis.
+
 ## Business Impact
 
+Before implementation:
+
+- Forecasting activities relied heavily on manual analysis.
+- Planning processes varied between business units.
+- Expansion planning depended largely on expert judgment.
+- Data consolidation required significant manual effort.
+
+After implementation:
+
+- Planning decisions became forecast-driven.
+- Forecasting methodology was standardized across locations.
+- Commercial and financial planning gained greater visibility.
+- New store evaluations could be supported with quantitative estimates.
+- Inventory allocation decisions became more data-informed.
+- Executive teams gained access to consolidated planning dashboards.
+
+The platform enabled a more scalable and repeatable planning process while improving visibility into expected business performance.
 ![Business Impact](./assets/business_impact.png)
 
-The forecasting platform transformed traditional planning processes by providing a standardized, data-driven methodology for forecasting, inventory planning, budgeting, and store expansion decisions.
+---
 
-Key benefits included:
+## Skills Demonstrated
 
-- Improved visibility into future sales performance
-- Better inventory allocation decisions
-- Support for commercial budgeting processes
-- Reduced reliance on manual forecasting methods
-- Standardized planning across locations
- 
+### Forecasting
+
+- Time Series Forecasting
+- Demand Forecasting
+- Retail Forecasting
+- Growth Projection
+
+### Business Analytics
+
+- Commercial Planning
+- Budgeting
+- Decision Support
+- Executive Reporting
+
+### Retail Analytics
+
+- Store Performance Analysis
+- New Store Planning
+- Product Group Forecasting
+- Demand Planning
+
+### Data Engineering
+
+- SAP HANA Integration
+- ETL Automation
+- Data Consolidation
+
+### Visualization
+
+- Power BI
+- Executive Dashboards
+
+---
+
 ## Confidentiality Notice
 
 This repository is a portfolio version of a real-world enterprise forecasting solution.
@@ -181,4 +259,6 @@ All sensitive information has been removed or anonymized, including:
 
 Marco Arciba
 
-Analytics & AI Leader | Turning Data into Business Decisions
+**Senior Data Scientist | Forecasting, Decision Science, Industrial AI & Optimization**
+
+Turning Data into Business Decisions
